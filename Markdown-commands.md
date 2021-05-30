@@ -19,3 +19,16 @@ Here are list of things you have to practice using markdown
 
 Uploading a image
 ![Sweet dish](https://github.com/reetikaawani/mytermpractice/blob/main/IMG-20210529-WA0002.jpg)
+
+### create link to web page
+
+Know more about hair, click on link
+[Hair care](https://vedix.com/)
+
+### 
+
+### YouTube video
+[Know about wine](https://youtu.be/-hovRsLOvV8)
+
+
+### create table of content
