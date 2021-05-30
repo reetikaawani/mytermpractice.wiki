@@ -18,3 +18,4 @@ Here are list of things you have to practice using markdown
 #### Upload image
 
 Uploading a image
+![Sweet dish](https://github.com/reetikaawani/mytermpractice/blob/main/IMG-20210529-WA0002.jpg)
