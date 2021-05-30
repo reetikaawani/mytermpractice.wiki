@@ -14,3 +14,7 @@ Here are list of things you have to practice using markdown
 |1|reetikaa|yes|
 |2|suhas|yes|
 |3|simran|yes|
+
+#### Upload image
+
+Uploading a image
