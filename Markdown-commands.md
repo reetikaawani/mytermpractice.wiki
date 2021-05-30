@@ -5,3 +5,12 @@ Let's practice markdown commands
 ## To do list
 
 Here are list of things you have to practice using markdown
+
+### let's make a table
+
+
+| Serial no.1 | name of the candidates | attendence |
+---| ---| ---
+|1|reetikaa|yes|
+|2|suhas|yes|
+|3|simran|yes|
